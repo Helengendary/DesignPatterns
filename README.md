@@ -1,27 +1,44 @@
-# Atividade
+Oi professor, me desuclpe pelo atraso!! Mas não usei IA, só slides para buscar as palavras que não sei exatamento o significado.
+# Code smells que encontrei
 
-Que tal refletirmos um pouco sobre o que acontece com esse código quando novos requisitos são adicionados?
+- Método longissímo
+- Nomes ruins das varíaveis
+- Era melhor usar ENUM
+- Números surgidos no nada
+- Uma coisa que eu odeio neste código é que ele printa toda vez que ele percorre a lista, ODIEI ISSO, então arrumei para não fazer isso 
+- record no meio da class
+- tudo em um arquivo
+- tudo dentro do if para ver se a lista é vazia
+
+# O que fiz?
+
+- Cada formatação virou um mmétodo
+- Tirei o print do for
+- Mudei o nome das varíaveis 
+- o tema virou enum
+- criar arquivo para o record
+
+# ajuda 
+Gostaria de saber o que dá para fazer mais, por exemplo, acredito que o formato pelo qual as linha são escritas ( o espaçamento) pode ser reduzido. Tem algo mais que o senhor espera que eu mude. Pode me responder nos comentáriso da tarefa, por favor.
 
 ---
 
-## 🎯 DIFICULDADES DO CÓDIGO
-Minha difilculdade foi só não conhecer alguns detalhes sobre a linguagem, por exemplo, como fazer a formatação da separação em decimal e milha. Coisas assim eu pesquisei para saber.
+## 🎯 Objetivo da Atividade
 
-Mas a lógica está bem parecida com USER, então eu só peguei e deixei da maneira que eu faria. Exemplo, em USER eu não gosto que todo vez ele imprima a lista toda de nomes, então, criei um método separado só para criar o String Building para no print só printar.
+A classe `UsuarioPrinter` implementa uma funcionalidade completa e operacional: ela recebe uma lista de usuários e renderiza uma tabela formatada no console.
 
-Talvez devesse melhorar meus comentários do código.
+Apesar de o programa funcionar perfeitamente do ponto de vista funcional, a estrutura interna do código contém diversas fragilidades de design que impactam diretamente a sua evolução, legibilidade e facilidade de testes.
 
-Tive dificuldade em saber como nomear as variáveis.
+Sua missão como aluno é analisar o código-fonte, identificar os pontos de melhoria estruturais e aplicar as refatorações necessárias para elevar a qualidade do projeto sem alterar a saída gerada no console.
 
-## 📋 Reflexão final
+---
 
-Ao final da implementação reflita:
+## 📋 Proposta de Exercício
 
-1. Sua solução ficou com muito código duplicado? 
-RESPOSTA: NÃO
+1. **Análise Crítica:** Esquadrinhe o método `print` e identifique as violações de boas práticas de programação e orientação a objetos.
+2. **Mapeamento:** Liste quais sintomas de código deteriorado (*Code Smells*) estão presentes e quais princípios de design foram violados.
+3. **Refatoração:** Aplique técnicas de refatoração para transformar o código em uma solução limpa, bem estruturada e fácil de manter.
 
-2. O que aconteceria se uma terceira classe tivesse que ser adicionada?
-RESPOSTA: NÃO ENTENDI A PERGUNTA
 ---
 
 ## 🛠️ Requisitos para Execução
@@ -31,6 +48,6 @@ RESPOSTA: NÃO ENTENDI A PERGUNTA
 ### Como Executar
 
 ```bash
-javac PlanetasPrinter.java
-java PlanetasPrinter
+javac UsuarioPrinter.java
+java UsuarioPrinter
 ```
